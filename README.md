@@ -278,3 +278,7 @@ pub.save_figure(fig, "exports/research/research_showcase", formats=("png", "pdf"
 ## License
 
 GNU General Public License v3.0 or later. See [`LICENSE`](LICENSE).
+
+---
+
+If this was useful, a star helps others find it.
